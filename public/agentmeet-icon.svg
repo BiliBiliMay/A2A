@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="AgentMeet icon">
+  <rect width="512" height="512" rx="108" fill="#1c1917"/>
+  <circle cx="166" cy="190" r="54" fill="#bef264"/>
+  <circle cx="346" cy="190" r="54" fill="#a7f3d0"/>
+  <path d="M166 244c-60 0-108 45-108 101v17c0 12 10 22 22 22h172c12 0 22-10 22-22v-17c0-56-48-101-108-101Z" fill="#bef264"/>
+  <path d="M346 244c-60 0-108 45-108 101v17c0 12 10 22 22 22h172c12 0 22-10 22-22v-17c0-56-48-101-108-101Z" fill="#a7f3d0" opacity=".92"/>
+  <path d="M190 168h132M190 210h132" stroke="#1c1917" stroke-width="26" stroke-linecap="round"/>
+</svg>
